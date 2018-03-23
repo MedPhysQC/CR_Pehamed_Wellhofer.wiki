@@ -5,7 +5,7 @@ This module analyses CR and DR images with a Pehamed Alpha or Wellhofer Testplat
 The results of the QC are strongly dependent on the acquisition protocol used.
 
 ## Status
-Released
+Released. The code needs a cleanup.
 
 ## Dependencies
 ### system
