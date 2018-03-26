@@ -29,7 +29,7 @@ The analysis module expects a dicom_series.
 ### config
 Several config.json files for analysis at dicom_series level are provided. Most configs are for Philips machines. Generally each combination of tube and detector has its own config and its own selector.
 
-The config describes four different actions for the module:
+The config describes 3 different actions for the module:
 
 * **acqdatetime** Extracts the correct data/time for the analysed dicom file. Does not take any parameters.
 * **header_series** Extracts several tags from the analysed dicom file, that can be used to validate if the correct acquisition protocol has been used. Needs the same parameters as qc_series, but the only meaningful parameter is "auto_suffix".
