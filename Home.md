@@ -1,5 +1,6 @@
 # QC CR Pehamed_Wellhofer Module
-## Abstract
+
+## Summary
 This module analyses CR and DR images with a Pehamed Alpha or Wellhofer Testplatte phantom. Analysis comprises XRay Edges, Bar Pattern, Cu steps, Low contrast, Uniformity. This module was build for older CR systems and has lots of tweaks for guessing the needed run-time parameters from incomplete dicom headers. Most of that magic is far easier to solve by strict specification of the acquisition protocol.
 
 The results of the QC are strongly dependent on the acquisition protocol used.
@@ -8,10 +9,12 @@ The results of the QC are strongly dependent on the acquisition protocol used.
 Released. The code needs a cleanup.
 
 ## Dependencies
-### system
+### Packages (apt/yum)
+
 None
 
-### pip
+### Packages (pip)
+
 * pillow
 * numpy
 * pydicom
